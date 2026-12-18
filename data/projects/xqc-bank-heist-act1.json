@@ -1,0 +1,21 @@
+{
+  "id": "xqc-bank-heist-act1",
+  "order": 7,
+  "title_zh": "银行劫案 · 第一幕（逐镜头口述）",
+  "title_en": "Bank heist — Act 1 (shot-by-shot dictation)",
+  "streamer": "xQc",
+  "source_id": "xqc-2026-12-16",
+  "tags": [
+    "剧情",
+    "打斗",
+    "翻车复盘"
+  ],
+  "fight_scene": true,
+  "tools": [
+    "Kling 4.5"
+  ],
+  "start_t_sec": 25727,
+  "start_t_label": "7:08:47",
+  "summary_zh": "约 5 分钟、24 FPS、1080p 的银行劫案第一幕：复古风、日语配音英文字幕，从递纸条、跳上柜台、报警，到女人把枪当手里剑扔出、双钻头钻金库、烟雾弹逃脱、摩托被追到桥上黑屏。他用约 5 分钟逐镜头口述，并要求 gauntlet 循环死磕画风直到接近参考。最后评价整体不行（\"i think it was pretty bad\"）。",
+  "key_takeaway_zh": "超长逐镜头口述 + 循环逼近画风，最后仍不满意，和 15 秒分段的结论呼应。"
+}

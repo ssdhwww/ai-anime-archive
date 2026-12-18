@@ -1,0 +1,19 @@
+{
+  "id": "xqc-freestyle-fight",
+  "order": 6,
+  "title_zh": "AI 自由发挥 · 1 分钟打斗短片",
+  "title_en": "AI freestyle — 1-minute fight short",
+  "streamer": "xQc",
+  "source_id": "xqc-2026-12-16",
+  "tags": [
+    "打斗"
+  ],
+  "fight_scene": true,
+  "tools": [
+    "Kling 4.5"
+  ],
+  "start_t_sec": 25427,
+  "start_t_label": "7:03:47",
+  "summary_zh": "1 分钟少年漫 / 2D 漫画风动作：冲击帧、黑边、血腥和 Berserk 式斩击、火影式武术打斗，剧情和台词交给 AI 自己发挥。开头说 12fps / 720p，随后改成 24 FPS。",
+  "key_takeaway_zh": "只给风格和动作要素，把内容交给 AI 自由发挥，是和逐镜头口述相反的做法。"
+}

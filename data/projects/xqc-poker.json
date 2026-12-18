@@ -1,0 +1,30 @@
+{
+  "id": "xqc-poker",
+  "order": 3,
+  "title_zh": "扑克 · 2 分钟电影感分屏",
+  "title_en": "Poker — 2-minute cinematic split screen",
+  "streamer": "xQc",
+  "source_id": "xqc-2026-12-16",
+  "tags": [
+    "运动/竞技",
+    "剧情"
+  ],
+  "fight_scene": false,
+  "tools": [
+    "Kling 4.5"
+  ],
+  "start_t_sec": 20807,
+  "start_t_label": "5:46:47",
+  "summary_zh": "2 分钟扑克对局：四人全下、老千暗中换牌喊 \"quads\"，配黑边、跳切观众、分屏反应和陨石落地般的冲击帧。已剪成切片发布。",
+  "key_takeaway_zh": "分屏反应 + 冲击帧 + 黑边是他反复要求的电影感组合。",
+  "published_clips": [
+    {
+      "platform": "youtube",
+      "url": "https://youtube.com/shorts/Sg_P9CsAsjo"
+    },
+    {
+      "platform": "x",
+      "url": "https://x.com/danmakukirinuki/status/2133093942170391036"
+    }
+  ]
+}

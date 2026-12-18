@@ -1,0 +1,19 @@
+{
+  "id": "xqc-chess",
+  "order": 2,
+  "title_zh": "国际象棋 · 快切与将死冲击",
+  "title_en": "Chess — fast cuts and checkmate impact",
+  "streamer": "xQc",
+  "source_id": "xqc-2026-12-16",
+  "tags": [
+    "运动/竞技"
+  ],
+  "fight_scene": false,
+  "tools": [
+    "Kling 4.5"
+  ],
+  "start_t_sec": 20395,
+  "start_t_label": "5:39:55",
+  "summary_zh": "30 秒 1080p：棋手加速落子、猛拍棋钟，特写冲击帧，最后用马将死、棋子像导弹一样砸下。没有参考图生成，结果不算差但转场和音效被吐槽。",
+  "key_takeaway_zh": "没有参考图时转场容易出问题；冲击音效（砸下）没做到位。"
+}

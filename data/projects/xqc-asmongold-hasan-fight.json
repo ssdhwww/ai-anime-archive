@@ -1,0 +1,19 @@
+{
+  "id": "xqc-asmongold-hasan-fight",
+  "order": 4,
+  "title_zh": "Asmongold vs Hasan · 1v1 武术打斗",
+  "title_en": "Asmongold vs Hasan — 1v1 martial arts fight",
+  "streamer": "xQc",
+  "source_id": "xqc-2026-12-16",
+  "tags": [
+    "打斗"
+  ],
+  "fight_scene": true,
+  "tools": [
+    "Kling 4.5"
+  ],
+  "start_t_sec": 21421,
+  "start_t_label": "5:57:01",
+  "summary_zh": "2 分钟 1080p 1v1 武术打斗，火影式召唤（巨型蟑螂 vs 守护犬），结尾两人和解。初版崩了之后他重写 prompt，关键技巧是把「画风参考」和「场景/动作参考」分开指定，并加入进击的巨人打斗场面作参考。",
+  "key_takeaway_zh": "打斗参考图分工：画风参考一张，动作/场景参考另一张，再加具体作品的打斗片段（进击的巨人）。"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "xqc-deep-sea-fishing",
+  "order": 5,
+  "title_zh": "深海钓鱼 / 海怪 · 过长 prompt 反面教材",
+  "title_en": "Deep-sea fishing / sea monster — over-prompting example",
+  "streamer": "xQc",
+  "source_id": "xqc-2026-12-16",
+  "tags": [
+    "剧情",
+    "翻车复盘"
+  ],
+  "fight_scene": false,
+  "tools": [
+    "Kling 4.5"
+  ],
+  "start_t_sec": 22703,
+  "start_t_label": "6:18:23",
+  "summary_zh": "暴风雨中的深海钓鱼比赛，最后钓出海怪，日语配音、3 分钟。prompt 写得非常长，成品翻车，他自评 \"I prompted too hard\"，随后总结长 prompt 不如第一版，最好每约 15 秒分段写。",
+  "key_takeaway_zh": "prompt 太长反而变差：按每约 15 秒一段来写，并认真对待每一段。"
+}

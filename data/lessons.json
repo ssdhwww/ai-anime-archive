@@ -1,0 +1,32 @@
+{
+  "lessons": [
+    {
+      "id": "split-references",
+      "title_zh": "打斗参考图分工",
+      "text_zh": "画风参考和动作/场景参考分开给：\"for the art style itself use this as reference but for scenery slash for the actions use this\"，并加入进击的巨人打斗场面作参考。",
+      "event_ids": ["fight-lesson-split-refs", "fight-aot-ref"],
+      "tags": ["打斗"]
+    },
+    {
+      "id": "chunk-15s",
+      "title_zh": "每约 15 秒分段写 prompt",
+      "text_zh": "他总结第一版往往更好、prompt 一长就变差，建议每约 15 秒一段来写，并认真对待每一段。深海钓鱼就是 \"I prompted too hard\" 的反面例子。",
+      "event_ids": ["lesson-15s", "lesson-15s-b", "fish-feedback-overprompt"],
+      "tags": ["翻车复盘"]
+    },
+    {
+      "id": "kling-45-version",
+      "title_zh": "确认用的是 Kling 4.5",
+      "text_zh": "打斗初版翻车后他发现在用旧模型，要求 \"use kling four point five with these references\"；银行劫案结尾也再次强调 Kling 4.5。字幕常把 Kling 误识别成 cling / claim / claying。",
+      "event_ids": ["fight-model-fix", "bank-kling-reminder"],
+      "tags": []
+    },
+    {
+      "id": "golf-best",
+      "title_zh": "简单题材也能最好看",
+      "text_zh": "回看时他认为高尔夫那部视觉上最好：\"the golf one was the best one visually by a long shot\"。",
+      "event_ids": ["golf-feedback-best"],
+      "tags": ["运动/竞技"]
+    }
+  ]
+}
