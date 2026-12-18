@@ -1,21 +1,33 @@
 {
   "id": "xqc-bank-heist-act1",
   "order": 7,
-  "title_zh": "银行劫案 · 第一幕（逐镜头口述）",
-  "title_en": "Bank heist — Act 1 (shot-by-shot dictation)",
+  "title": "Bank heist: Act 1",
   "streamer": "xQc",
   "source_id": "xqc-2026-12-16",
-  "tags": [
-    "剧情",
-    "打斗",
-    "翻车复盘"
-  ],
-  "fight_scene": true,
+  "date": "2026-12-16",
   "tools": [
     "Kling 4.5"
   ],
-  "start_t_sec": 25727,
-  "start_t_label": "7:08:47",
-  "summary_zh": "约 5 分钟、24 FPS、1080p 的银行劫案第一幕：复古风、日语配音英文字幕，从递纸条、跳上柜台、报警，到女人把枪当手里剑扔出、双钻头钻金库、烟雾弹逃脱、摩托被追到桥上黑屏。他用约 5 分钟逐镜头口述，并要求 gauntlet 循环死磕画风直到接近参考。最后评价整体不行（\"i think it was pretty bad\"）。",
-  "key_takeaway_zh": "超长逐镜头口述 + 循环逼近画风，最后仍不满意，和 15 秒分段的结论呼应。"
+  "tags": [
+    "Story",
+    "Fight"
+  ],
+  "prompts": [
+    {
+      "label": "Prompt",
+      "vod": {
+        "label": "7:09:41",
+        "t_sec": 25781,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25781"
+      },
+      "text": "Okay, now I want you to make one last anime, but I want you to just focus hard on this one. Swarm it, furnish it, and really extract the reference value.\n\nFive minutes, twenty-four FPS, 1080p. ... the robbers are robbing the city vault. Okay, so, do you make a style? Give me a good style, like I want... I wanted it to be dynamic. ... I wanted to have the art style found in... this reference, and you can gauntlet loop the fuck out of this, right, until the style looks about as close as it can be. Retro style, Japanese audio, English subtitles. Subtitles not over black bars, actually just at the bottom, overlaid on top of the scene.\n\nNormal day, normal day, every day in the city, sun is shining, very nice, calm... and they enter the big bank. Big bank, it's like a vault bank with a bunch of tellers and a bunch of customers. Okay, and four people walk in, okay, one woman, three men, wearing some leather jacket type attire. The lady's wearing some yellow fashionable type of suit, almost like they're gonna ride on a bike, like more motorcycle than sports attire, sport bike glasses.\n\nNow they walk in the bank and go up to the teller. Now the man slips the lady a piece of paper, okay, and a piece... \"don't make a scene, money in the bag\", whatever. You can kind of fill in the blanks on some of this, right, and give it some style, but that's basically the premise. It's very simple to begin with.\n\nOkay, then one of the men springs down and jumps very high, and I want this to be kind of a cinematic, over-dramatic thing with some black bars. Jumps in the air, right, almost like it's in a fighting scene, and lands onto the counter, where it makes a big, big boom, right, big boom. And then I want his glasses to become blacked out, where you can't see who he is, and there's a little bit of a reflection on his glasses. And then the man puts a hand in his leather bag that he's had since the beginning, of course, right, and he pulls out a sawed-off. \"Everybody stay calm, this is just another day at the city vault. Nobody make a scene, or I am gonna turn into a real demon.\"\n\nOkay, now the other men walk over, guns at the tellers, right, and then they tell them to open the vault at the basement of the bank. Now I want to see some jump cuts to other employees, other people, everybody scared, everybody is nervous. Jump cut to one of the employees, right. Nobody's looking at him, right, he's stressed out, and you can see he turns to the side and he presses the button under the desk, button press, right, it's a silent alarm. Jump cut, jump cut, almost like a wire... the camera now sees the wire, electrical wire inside of the wood of the counter, and the wire leads to a sort of telephone device. It rings, wire goes to the ground, across the city, and goes back into the other telephone, which is a telephone of the policeman with the hat. The police picks up, \"yes, this is the police dispatch, state your emergency\". Jump cut back to the other guy, right, that rang the alarm, doesn't say anything, because he doesn't want to make a sound, he doesn't want the bike robbers to know what the fuck is up, right.\n\nOkay, then, as they make themselves go down to the vault, other scene, right, they start to go down to the vault with an employee at gunpoint, so that they could get the key or the code, okay. A civilian, one of the employees, stands up from behind the counter, makes a run for it, right. The lady pulls her gun out, aims at him, second-guesses what she's gonna do, and then she launches her gun forward like a shuriken. The gun flips and flips and flips, and then it hits the runner in the back of the head and knocks them out. Guy from down there says \"what's going on up there\", and then she replies with aura and says \"it's been handled\".\n\nThen they open the gates with the employee at the bottom of the vault, and then they make their way to the big, big vault door, massive, huge. Then a guy says \"this bank is too secure, we don't have the equipment for this\". Main guy once again drops the bag dramatically, both hands are in the bag, crosses both hands, right, like Reaper from Overwatch, pulls out two mega drills, one on each arm, like he's carrying big miniguns, and then he rams it onto the side of the vault, and it starts to drill, and then the noises happen when he starts to drill the vault.\n\nOkay, okay, then another guy notices something, runs upstairs, squints his eyes, right, black bars again, looks out front. He sees a glimpse of a police officer's head peeping inside, yells to the other guys, \"we have a problem, the police have arrived\". Other guy down there, right, says \"I'm on [it]\"... Okay, so then [he] plugs in a device with a special side door and starts to hack the systems in order to decode the keypad. Then at the same time the police start to make themselves into the vault, right, and they hide behind cover, and they start to talk with the other guys, right, they start to negotiate.\n\nThen I want some music that's kind of dramatic, music that's kind of stressful, like the time is ticking, tick tick tick, right, or they have to speed up because they're getting in. And then the guy with the drills, all the other guys are pressing him, \"we don't have time for this, we don't have time for this\", and then he answers, or it says, \"we do\", guy, and then he takes both his hands on the drills and drills hard, like he's pumping. I want some cinematic vibration, like people can feel the drilling in the room. Okay, then the other guys start yelling again, \"we have to go, we have to go\". Then the camera pans with the guy with the drills, he's actually looking backwards, back at the camera, right, well not really, at the front desk type of thing. The vault, there's a frame of impact, right, some big puff of air, the vault bang, it cracks open.\n\n... puts both his arms across his sides and says \"showtime\". Then the police start to make their way in, right, they start to flood, jump cuts, all the sides, all the police coming in, right, jump cuts to everybody, split-screen reaction frames, camera on the vault, camera loaded into the bags, money, money, money, money, all that. Then, one at a time, the police say \"we're coming in\", they rush down the stairs, right. The main man pulls out a smoke bomb and smacks the ground, like a smoke shield, smacks the ground, big puff. Police go, \"they're gonna get away\". We get in there, everybody, they get to the outside door that was hacked now, right. They get outside, they look around, there's nothing. There's a big dust and some noises of cars, and it's actually four... no, two motorcycles, and they have the money, but cop cars get out and they start chasing them. Dynamic scene, dramatic.\n\nAnd then they're about to make it to the bridge, and then cut, cut, black screen. End of act one, end of act one. And you have to wait for episode two, which is in production, but you can still get the manga scan, but don't, yeah, forget...\n\n... and find some kind of dialogue and some cool shots in all of that, and make it into a real kind of like an anime feel. Like, get some references, like study the art of cinema online, and really fill those gaps, and get some cool scenes in there. It's made to be a classic bank heist, right, it's the opener. And super mega swarm this, put a bunch of agents on all tasks, all scenes, put it together, and loop it, loop it if you have to, to make it look good, and it's high quality, as good as the reference frames. And then send it in Kling 4.5, remember, Kling 4.5."
+    }
+  ],
+  "results": [
+    {
+      "label": "7:30:12",
+      "t_sec": 27012,
+      "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=27012"
+    }
+  ]
 }

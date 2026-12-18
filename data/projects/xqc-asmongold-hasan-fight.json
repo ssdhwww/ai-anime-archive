@@ -1,19 +1,41 @@
 {
   "id": "xqc-asmongold-hasan-fight",
   "order": 4,
-  "title_zh": "Asmongold vs Hasan · 1v1 武术打斗",
-  "title_en": "Asmongold vs Hasan — 1v1 martial arts fight",
+  "title": "Asmongold vs Hasan: 1v1 martial arts fight",
   "streamer": "xQc",
   "source_id": "xqc-2026-12-16",
-  "tags": [
-    "打斗"
-  ],
-  "fight_scene": true,
+  "date": "2026-12-16",
   "tools": [
     "Kling 4.5"
   ],
-  "start_t_sec": 21421,
-  "start_t_label": "5:57:01",
-  "summary_zh": "2 分钟 1080p 1v1 武术打斗，火影式召唤（巨型蟑螂 vs 守护犬），结尾两人和解。初版崩了之后他重写 prompt，关键技巧是把「画风参考」和「场景/动作参考」分开指定，并加入进击的巨人打斗场面作参考。",
-  "key_takeaway_zh": "打斗参考图分工：画风参考一张，动作/场景参考另一张，再加具体作品的打斗片段（进击的巨人）。"
+  "tags": [
+    "Fight"
+  ],
+  "prompts": [
+    {
+      "label": "Prompt (v1)",
+      "vod": {
+        "label": "5:57:01",
+        "t_sec": 21421,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21421"
+      },
+      "text": "Okay, I want you to make a 1080p two-minute clip anime, with this reference, of an intense one-v-one martial arts fight of these two.\n\nIt's two individuals, but they both are going to have interjecting allies slash co-op entry, just like in Naruto with the frog guy, but it's Asmongold with the King Cockroach and Hasan with the Guardian Dog Kaya coming out. Now they're both going to fight one another, right, but as Asmongold goes down, right... but then the roach's head pops, says \"impossible\", and then he says \"roach, come to my aid\", and this big monster cockroach comes out of the back, in the background, like it's a towering monstrosity, puts both legs forward and roars, right. It lands on the ground so hard the ground breaks, the rocks explode. Hasan gets launched back, lands on his back, and he says \"Kaya, please\". And as the zap comes out, electricity manifests from the ground, from the crater of the rocks, the zaps come out, and a lot of electricity noises.\n\nAnd nobody wins. Both of them are... whatever. The dog lands above him, all four legs around his body like a protector, right, and then the fight continues, and it's roach against dog. ... injured, and they have an emotional discussion that violence doesn't solve any problems, and they just wish that they would go back to who they were before and had an amicable discussion instead. And then both of them pass out, and it just fades to black, and then the credits happen. I would have the credits be some random bullshit Japanese text, I don't even know, make up some names, we don't care, just filler text bullshit.\n\nAnd for the art style, it's pretty good, and then for the combat, use the one I..."
+    },
+    {
+      "label": "Prompt (v2)",
+      "vod": {
+        "label": "6:04:05",
+        "t_sec": 21845,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21845"
+      },
+      "text": "This looks awful. Stop, stop, stop, stop. We need to redo the whole prompt. I'm gonna give you more, better...\n\nYou're using an older model. Use Kling 4.5 with these references.\n\nFor the art style itself, use this as reference, but for scenery slash for the actions, use this.\n\nWhen it comes down to the size of the monsters, right, which is the dog and the cockroach, I want it to be inspired... use that as reference. And then for the art style, I want you to use this as reference.\n\nThen use this... sent you earlier as well, that's for the actual acts and the combats. And then I'll give references for the actual models. You're gonna have to animatify, you have to transform it to anime version, public figure Asmongold and Hasan.\n\nI like the Attack on Titan combat scene. ... grapples, shot under the cockroach, right, and then spins around its head, and then pulls some wire, and it cuts his head off and shit like that. ... and in the background a bunch of... and he says \"you are no match for the insect\"."
+    }
+  ],
+  "results": [
+    {
+      "label": "6:04:05",
+      "t_sec": 21845,
+      "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21845"
+    }
+  ]
 }

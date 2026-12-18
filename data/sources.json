@@ -5,17 +5,14 @@
       "streamer": "xQc",
       "platform": "kick",
       "title": "SLOP CODDING",
-      "full_title": "🐃LIVE🐃ALERT🐃DRAMA🐃NEWS🐃VIDEOS🐃REACTS🐃THINGS🐃LOCK IN🐃SLOP CODDING A LITTLE🐃BIG PROGRESS🐃ON GAME🐃MAYBE RELEASE TODAY?🐃BOOP🐃",
       "date": "2026-12-16",
       "start_jst": "2026-12-16 06:30 JST",
       "vod_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393",
       "vod_uuid": "01a27b9c-cb78-77b5-b7ca-409f9e53b393",
-      "backup_youtube_url": "https://www.youtube.com/watch?v=TX7pBc03TPs",
-      "backup_youtube_title": "xQc Vibe Codes NEW Games & 7 ANIMES...",
-      "backup_youtube_note": "Official edited highlight; its timestamps differ from the Kick VOD.",
-      "caption_source": "Kick VOD English captions (spoken auto-captions, line-level timing)",
-      "anime_range_label": "5:14:31–7:34:00",
-      "notes_zh": "xQc 本场用 Kling 4.5 做 anime 的部分集中在 VOD 5:14–7:34，共 7 部作品。Kick VOD 可能在 1–2 周后失效，届时改用 backup_youtube_url。"
+      "youtube_url": "https://www.youtube.com/watch?v=TX7pBc03TPs",
+      "youtube_note": "Official edited highlight; its timestamps differ from the Kick VOD.",
+      "caption_source": "Kick VOD English captions (spoken narration)",
+      "anime_range": "5:14:31-7:34:00"
     }
   ]
 }

@@ -1,30 +1,37 @@
 (function(){
   var tabs=document.querySelectorAll('button.tab'),filters=document.querySelectorAll('button.f');
-  var cards=document.querySelectorAll('#projects .card'),projects=document.getElementById('projects');
-  var external=document.getElementById('external'),overall=document.getElementById('overall');
-  var filterBar=document.getElementById('filterbar'),count=document.getElementById('count');
-  var current='全部';
+  var works=document.getElementById('works'),xlikes=document.getElementById('xlikes');
+  var current='All',tab='works';
   function apply(){
-    var shown=0;
-    cards.forEach(function(c){
+    var scope=tab==='works'?works:xlikes;
+    scope.querySelectorAll('.work').forEach(function(c){
       var tags=(c.getAttribute('data-tags')||'').split('|');
-      var ok=current==='全部'||tags.indexOf(current)>=0;
-      c.hidden=!ok; if(ok) shown++;
+      c.hidden=!(current==='All'||tags.indexOf(current)>=0);
     });
-    if(count) count.textContent=shown+' / '+cards.length+' 个作品';
   }
   filters.forEach(function(b){b.addEventListener('click',function(){
     current=b.getAttribute('data-filter');
     filters.forEach(function(x){x.classList.toggle('on',x===b)});apply();
   });});
   tabs.forEach(function(t){t.addEventListener('click',function(){
-    var v=t.getAttribute('data-tab');
+    tab=t.getAttribute('data-tab');
     tabs.forEach(function(x){x.classList.toggle('on',x===t)});
-    var isX=v==='x';
-    external.hidden=!isX; projects.hidden=isX; filterBar.hidden=isX;
-    if(overall) overall.hidden=isX;
-    if(isX){history.replaceState(null,'','#external');}else{history.replaceState(null,'','#projects');}
+    works.hidden=tab!=='works';xlikes.hidden=tab!=='xlikes';
+    history.replaceState(null,'',tab==='xlikes'?'#xlikes':'#works');
+    apply();
   });});
-  if(location.hash==='#external'){var x=document.querySelector('button.tab[data-tab="x"]'); if(x) x.click();}
-  apply();
+  function fallback(text){
+    var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);
+  }
+  document.querySelectorAll('button.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var box=b.closest('.prompt').querySelector('.prompt-text');
+      var text=Array.prototype.map.call(box.querySelectorAll('p'),function(p){return p.textContent;}).join('\n\n');
+      var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1400);};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback(text);done();});}
+      else{fallback(text);done();}
+    });
+  });
+  if(location.hash==='#xlikes'){var x=document.querySelector('button.tab[data-tab="xlikes"]');if(x)x.click();}
 })();

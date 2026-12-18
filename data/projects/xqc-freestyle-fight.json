@@ -1,19 +1,26 @@
 {
   "id": "xqc-freestyle-fight",
   "order": 6,
-  "title_zh": "AI 自由发挥 · 1 分钟打斗短片",
-  "title_en": "AI freestyle — 1-minute fight short",
+  "title": "AI freestyle: 1-minute fight short",
   "streamer": "xQc",
   "source_id": "xqc-2026-12-16",
-  "tags": [
-    "打斗"
-  ],
-  "fight_scene": true,
+  "date": "2026-12-16",
   "tools": [
     "Kling 4.5"
   ],
-  "start_t_sec": 25427,
-  "start_t_label": "7:03:47",
-  "summary_zh": "1 分钟少年漫 / 2D 漫画风动作：冲击帧、黑边、血腥和 Berserk 式斩击、火影式武术打斗，剧情和台词交给 AI 自己发挥。开头说 12fps / 720p，随后改成 24 FPS。",
-  "key_takeaway_zh": "只给风格和动作要素，把内容交给 AI 自由发挥，是和逐镜头口述相反的做法。"
+  "tags": [
+    "Fight"
+  ],
+  "prompts": [
+    {
+      "label": "Prompt",
+      "vod": {
+        "label": "7:03:47",
+        "t_sec": 25427,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25427"
+      },
+      "text": "Use [Kling] 4.5 to make a twelve fps anime, 720p, one minute total runtime, shonen style, like 2D kind of manga style action, with impact frames and cuts, and some black bar moment, cinematic reaction frames, blood splatter, shot zoom-in, action camera. Berserk style gore, slice combat, Naruto insane martial arts, like realism fighting style, active punch, and whatever.\n\nI want you to think of concepts and go wild, like actually sit down and hallucinate dialogue. Like, if you have an idea, just do that. Whatever something that I said, just come up with some of your own ideas. Like, I want you to imagine it the way that you want.\n\nTwenty-four FPS. The chatters are saying, yeah, twenty-four FPS. Lock it in, swarm it, swarm every component."
+    }
+  ],
+  "results": []
 }

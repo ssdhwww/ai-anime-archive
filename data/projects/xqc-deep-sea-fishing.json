@@ -1,20 +1,32 @@
 {
   "id": "xqc-deep-sea-fishing",
   "order": 5,
-  "title_zh": "深海钓鱼 / 海怪 · 过长 prompt 反面教材",
-  "title_en": "Deep-sea fishing / sea monster — over-prompting example",
+  "title": "Deep-sea fishing / sea monster",
   "streamer": "xQc",
   "source_id": "xqc-2026-12-16",
-  "tags": [
-    "剧情",
-    "翻车复盘"
-  ],
-  "fight_scene": false,
+  "date": "2026-12-16",
   "tools": [
     "Kling 4.5"
   ],
-  "start_t_sec": 22703,
-  "start_t_label": "6:18:23",
-  "summary_zh": "暴风雨中的深海钓鱼比赛，最后钓出海怪，日语配音、3 分钟。prompt 写得非常长，成品翻车，他自评 \"I prompted too hard\"，随后总结长 prompt 不如第一版，最好每约 15 秒分段写。",
-  "key_takeaway_zh": "prompt 太长反而变差：按每约 15 秒一段来写，并认真对待每一段。"
+  "tags": [
+    "Story"
+  ],
+  "prompts": [
+    {
+      "label": "Prompt",
+      "vod": {
+        "label": "6:22:33",
+        "t_sec": 22953,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22953"
+      },
+      "text": "You're on Kling 4.5, and this one is gonna be about fishing. Okay, so they're on a big boat in the middle of a storm, deep-sea fishing. Okay, the boat is rocking back and forth, there's lightning that keeps happening, the waves are huge, and they keep rocking back and forth, and they're having a hard time holding on, and they're fighting just to keep balance.\n\nOkay, and there's four guys [at] the side of a boat, right, and it's a little bit of a competition, who gets the biggest fish. Now the first guy reels his fish, okay. After pulling vigorously, he pulls out a massive trout, right, holds it on his chest with both his arms, and it's still flapping around, and he brags to the others about his fish. Then the second... \"not bad, but then watch this\", pulls his rod, right, but he has a standard boot instead. He has no fish, only a boot, and the boot lands on his head, and then the other guy laughs. Third guy says \"oh, I think I got this\", and then he pulls massive, and he gets a massive bluefin tuna that's so big, when it lands at the back of the boat, it rocks the boat.\n\nOkay, but then there's a little bit of silence, and then the boat starts to tip down, and everybody wonders what is happening, and it cuts to the split-screen reaction. Everybody is surprised and scared, everybody's holding onto the railings for dear life. The boat is now going almost into the water, water starting to get in, because the strength of whatever is on the rod of the fourth guy is pulling the boat down. He runs at the back of the boat and starts to pull, and then his muscles start to bulge, like a Super Saiyan, super hard, and he pulls vigorously for a while.\n\nAnd then big zoom-in on the rod, right, where you can feel the tension on the rod, and then the camera goes up along the rod, right, the camera follows the string down into the water. The camera is now into the water and goes down. You can't see anything yet because it's too dark in there, right? The camera keeps going down, and then you see the face of the Loch Ness leviathan sea creature. Camera zooms back out to the people that are scared, and then he slams it up, and then the entire massive underwater beast comes out of the ocean, in the air, super high, and then, almost at its peak climax height, a big lightning strike happens at the same time, to show how... rocks and almost breaks, and they crash onto an island, right, where they inevitably pass out. And then they wake up, it's daytime, and there's the big Loch Ness monster creature next to them that he fished out, and that's it.\n\nAlso make sure it's in Japanese, and have some dialogue in there as well. And make this... I think I said... I don't know how much time I said, but make it three minutes, and cut it into even smaller English subtitles. And I'll give you some visual references, and make sure you swarm all of that hard so that it gets done. Swarm as many agents as you can, do everything that you need to do.\n\n... that's perfect. This is gonna be used as a reference for the fish being caught and how dynamic the frames are. I want impact frames on the pull-out and the fish landing and all that. Make it dramatic, with black bars, reaction..."
+    }
+  ],
+  "results": [
+    {
+      "label": "6:31:28",
+      "t_sec": 23488,
+      "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=23488"
+    }
+  ]
 }

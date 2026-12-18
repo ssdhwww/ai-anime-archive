@@ -5,84 +5,149 @@
       "streamer": "xQc",
       "platform": "kick",
       "title": "SLOP CODDING",
-      "full_title": "🐃LIVE🐃ALERT🐃DRAMA🐃NEWS🐃VIDEOS🐃REACTS🐃THINGS🐃LOCK IN🐃SLOP CODDING A LITTLE🐃BIG PROGRESS🐃ON GAME🐃MAYBE RELEASE TODAY?🐃BOOP🐃",
       "date": "2026-12-16",
       "start_jst": "2026-12-16 06:30 JST",
       "vod_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393",
       "vod_uuid": "01a27b9c-cb78-77b5-b7ca-409f9e53b393",
-      "backup_youtube_url": "https://www.youtube.com/watch?v=TX7pBc03TPs",
-      "backup_youtube_title": "xQc Vibe Codes NEW Games & 7 ANIMES...",
-      "backup_youtube_note": "Official edited highlight; its timestamps differ from the Kick VOD.",
-      "caption_source": "Kick VOD English captions (spoken auto-captions, line-level timing)",
-      "anime_range_label": "5:14:31–7:34:00",
-      "notes_zh": "xQc 本场用 Kling 4.5 做 anime 的部分集中在 VOD 5:14–7:34，共 7 部作品。Kick VOD 可能在 1–2 周后失效，届时改用 backup_youtube_url。"
+      "youtube_url": "https://www.youtube.com/watch?v=TX7pBc03TPs",
+      "youtube_note": "Official edited highlight; its timestamps differ from the Kick VOD.",
+      "caption_source": "Kick VOD English captions (spoken narration)",
+      "anime_range": "5:14:31-7:34:00"
     }
   ],
   "projects": [
     {
       "id": "xqc-golf-dbz",
       "order": 1,
-      "title_zh": "高尔夫 · 少年漫 / DBZ 冲击感",
-      "title_en": "Golf — shonen / DBZ impact",
+      "title": "Golf: shonen / DBZ impact",
       "streamer": "xQc",
       "source_id": "xqc-2026-12-16",
-      "tags": [
-        "运动/竞技"
-      ],
-      "fight_scene": false,
+      "date": "2026-12-16",
       "tools": [
         "Kling 4.5"
       ],
-      "start_t_sec": 19390,
-      "start_t_label": "5:23:10",
-      "summary_zh": "本场第一部 anime：少年漫风格的高尔夫挥杆，冲击波、DBZ 式镜头切换和观众反应。追加超赛三级别的震动/冲击帧后，xQc 在 6:57:13 评价它是视觉上最好的一部（\"the golf one was the best one visually by a long shot\"）。",
-      "key_takeaway_zh": "简单题材 + 夸张的冲击反应（帽子飞、草皮掀起、地面震动）也能做出最强的视觉效果。"
+      "tags": [
+        "Sports"
+      ],
+      "prompts": [
+        {
+          "label": "Prompt (v1)",
+          "vod": {
+            "label": "5:23:10",
+            "t_sec": 19390,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=19390"
+          },
+          "text": "Use Kling 4.5 to make a... okay, you know what, let's just do something simple, so it doesn't take too many credits. Something basic, but with some cinematics.\n\nGolfing, right, and it has this crazy big swing at the ball, and then it does a big shock wave off the ball, right, and the ball curves in the air, and there's like a hole in one, right, with a big-ass impact like a meteor landing on the ground. Make it like a shonen style, like Super, and make a big crowd at the back, and everybody, with camera cutting like DBZ, everybody holds their breath as the ball is in the air, and everybody cheers when it lands, and make the other contestants fall on their knees when they see the shot and scream. And swarm all that. But before the shot, make the player think about his shot, and there's a little bit of a gust of wind, and he checks the wind, and then he looks like he's thinking about something, like he has an idea, like he's pondering the shot, and then he places himself at the ball, like he's about to...\n\nI want my scene to be forty-five seconds, and also I want it 1080p. Fuck it, 1080p."
+        },
+        {
+          "label": "Prompt (v2)",
+          "vod": {
+            "label": "5:35:31",
+            "t_sec": 20131,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20131"
+          },
+          "text": "Also, what about the impact frame? Chat, I want some... some fully... dog shit or farming, like shonen bullshit. Like, I want to see like fucking three hundred frames of the fucking people. I want... I want DBZ Super Saiyan Three.\n\nI want the guy's on the island with the golf club. He swings back, and he swings forward. As he starts swinging down, everybody's hats fly off, the fucking trees lose their leaves, all the waters, all the bunker full of sand, the ground rumbles, people are holding onto the ground, the fucking tee flies off the thing, and all the grass lifts off. All the other players flying in the air, just all the grass lifting off the green, you can see all the mud under the grass."
+        }
+      ],
+      "results": [
+        {
+          "label": "5:35:23",
+          "t_sec": 20123,
+          "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20123"
+        }
+      ]
     },
     {
       "id": "xqc-chess",
       "order": 2,
-      "title_zh": "国际象棋 · 快切与将死冲击",
-      "title_en": "Chess — fast cuts and checkmate impact",
+      "title": "Chess: fast cuts and checkmate impact",
       "streamer": "xQc",
       "source_id": "xqc-2026-12-16",
-      "tags": [
-        "运动/竞技"
-      ],
-      "fight_scene": false,
+      "date": "2026-12-16",
       "tools": [
         "Kling 4.5"
       ],
-      "start_t_sec": 20395,
-      "start_t_label": "5:39:55",
-      "summary_zh": "30 秒 1080p：棋手加速落子、猛拍棋钟，特写冲击帧，最后用马将死、棋子像导弹一样砸下。没有参考图生成，结果不算差但转场和音效被吐槽。",
-      "key_takeaway_zh": "没有参考图时转场容易出问题；冲击音效（砸下）没做到位。"
+      "tags": [
+        "Sports"
+      ],
+      "prompts": [
+        {
+          "label": "Prompt",
+          "vod": {
+            "label": "5:39:55",
+            "t_sec": 20395,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20395"
+          },
+          "text": "I want you to get cooking on a Kling 4.5 1080p anime with references.\n\nI wanna have a thirty-second clip, 1080p, where there's a crowd of people. Okay, then both players are sitting at the table, the clock is on the right. Okay, the players are making moves. The clock starts at twenty... one at a time, okay, and then they hit the clock with the hand, right. It gets closer and closer to zero, so the players accelerate their moves and smack the clock more vigorously. They smack the clock really hard, and as we get closer and closer to zero they hit harder and harder.\n\nAnd I want the camera to do some cool zoom-ins and some pause impact frames on a very close-up of the piece being used. Camera swaps to the top-down to see the players. I want them to start sweating, close-ups, impact frames, slowdowns.\n\nAnd then the player, one of them, wearing a black suit with a burgundy tie, with a very cool lush hairstyle, I want him to checkmate with the horse that squeezes the king where he's stuck, right. And then... camera super zooming on the horse, and it's going along the muzzle, and then its mane and its body, right, and then it has like a little sharp noise, zoom out, and then the piece goes flying down, and then the crowd goes roaring, and the camera bang, like a missile predator strike onto the ground, and the guy says \"mate\". And then a second of silence, and everybody jumps into cheerful cheering, and then the other player smacks the table when all the pieces go...\n\nI'm gonna link some reference to what... anime art style."
+        }
+      ],
+      "results": [
+        {
+          "label": "5:44:49",
+          "t_sec": 20689,
+          "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20689"
+        }
+      ]
     },
     {
       "id": "xqc-poker",
       "order": 3,
-      "title_zh": "扑克 · 2 分钟电影感分屏",
-      "title_en": "Poker — 2-minute cinematic split screen",
+      "title": "Poker: 2-minute cinematic split screen",
       "streamer": "xQc",
       "source_id": "xqc-2026-12-16",
-      "tags": [
-        "运动/竞技",
-        "剧情"
-      ],
-      "fight_scene": false,
+      "date": "2026-12-16",
       "tools": [
         "Kling 4.5"
       ],
-      "start_t_sec": 20807,
-      "start_t_label": "5:46:47",
-      "summary_zh": "2 分钟扑克对局：四人全下、老千暗中换牌喊 \"quads\"，配黑边、跳切观众、分屏反应和陨石落地般的冲击帧。已剪成切片发布。",
-      "key_takeaway_zh": "分屏反应 + 冲击帧 + 黑边是他反复要求的电影感组合。",
-      "published_clips": [
+      "tags": [
+        "Sports",
+        "Story"
+      ],
+      "prompts": [
         {
-          "platform": "youtube",
+          "label": "Prompt",
+          "vod": {
+            "label": "5:46:47",
+            "t_sec": 20807,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20807"
+          },
+          "text": "1080p. I will put the references linked at the bottom.\n\nI want a one-minute clip of a poker table. Now there's eight players at the table, but in his current hand only four players are still in. Okay, then a player looks at his card, big smirk, right, pauses, says \"I'm all in.\" Puts his hand back, winds back, pushes thousands of chips into the middle like a maniac.\n\nNow hold on, second player pauses, thinks for a bit, puts his hand on the table, says \"call,\" pushes all his chips in. Third player puts both his hands to the side and instantly shoves all in. Other players, everybody calls. The middle, the pile of chips is so high it's falling apart, it's falling apart.\n\nNow the first player has top two pair, second player has a full house, third player has a straight, the last player... well, not really. Actually it's not possible. In this anime it is possible, because the man that wins swaps a card. There's a trick where he's sleight of hand, sucks a card from under the table, swaps it into his hand and he slams it down the table, and he says \"quads.\" He says quads in an elongated way, yells it out.\n\n\"But that's impossible!\" The crowd with their hands on their heads. The player with the quads, his glasses, reflection of the other players, little effect on the glasses, he adjusts the glasses... Crowd goes roaring in celebration, dealer slides all the cash to the winner, flourishing pose slash or walk away.\n\nActually scrap, scrap, make it a two-minute clip. Two minutes, two minutes, so that it all fits in, and really take the time to build the cinematography with the black bars. Jump cut to the audience, split screen, slash whatever the man says, whatever, the man slams the ground. When he says quads, I want to have a split-screen reaction of all the other players, with impact frames of the cards going down, like a meteorite landing on the ground. Something grandiose, that's what I want. And I'll give you the references and swarm all that really hard."
+        },
+        {
+          "label": "Follow-up prompt",
+          "vod": {
+            "label": "5:53:42",
+            "t_sec": 21222,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21222"
+          },
+          "text": "Now I want you to use the whole video as a reference frame, right? But also the part itself where the timestamp is linked, where the punch lands. I want him, when he slams the card, just like that.",
+          "links": [
+            {
+              "label": "Reference",
+              "url": "https://youtu.be/Oc78yF8Wr58?t=186"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "label": "5:53:22",
+          "t_sec": 21202,
+          "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21202"
+        },
+        {
+          "label": "6:15:11",
+          "t_sec": 22511,
+          "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22511"
+        }
+      ],
+      "clips": [
+        {
+          "label": "Short",
           "url": "https://youtube.com/shorts/Sg_P9CsAsjo"
         },
         {
-          "platform": "x",
+          "label": "X post",
           "url": "https://x.com/danmakukirinuki/status/2133093942170391036"
         }
       ]
@@ -90,1168 +155,133 @@
     {
       "id": "xqc-asmongold-hasan-fight",
       "order": 4,
-      "title_zh": "Asmongold vs Hasan · 1v1 武术打斗",
-      "title_en": "Asmongold vs Hasan — 1v1 martial arts fight",
+      "title": "Asmongold vs Hasan: 1v1 martial arts fight",
       "streamer": "xQc",
       "source_id": "xqc-2026-12-16",
-      "tags": [
-        "打斗"
-      ],
-      "fight_scene": true,
+      "date": "2026-12-16",
       "tools": [
         "Kling 4.5"
       ],
-      "start_t_sec": 21421,
-      "start_t_label": "5:57:01",
-      "summary_zh": "2 分钟 1080p 1v1 武术打斗，火影式召唤（巨型蟑螂 vs 守护犬），结尾两人和解。初版崩了之后他重写 prompt，关键技巧是把「画风参考」和「场景/动作参考」分开指定，并加入进击的巨人打斗场面作参考。",
-      "key_takeaway_zh": "打斗参考图分工：画风参考一张，动作/场景参考另一张，再加具体作品的打斗片段（进击的巨人）。"
+      "tags": [
+        "Fight"
+      ],
+      "prompts": [
+        {
+          "label": "Prompt (v1)",
+          "vod": {
+            "label": "5:57:01",
+            "t_sec": 21421,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21421"
+          },
+          "text": "Okay, I want you to make a 1080p two-minute clip anime, with this reference, of an intense one-v-one martial arts fight of these two.\n\nIt's two individuals, but they both are going to have interjecting allies slash co-op entry, just like in Naruto with the frog guy, but it's Asmongold with the King Cockroach and Hasan with the Guardian Dog Kaya coming out. Now they're both going to fight one another, right, but as Asmongold goes down, right... but then the roach's head pops, says \"impossible\", and then he says \"roach, come to my aid\", and this big monster cockroach comes out of the back, in the background, like it's a towering monstrosity, puts both legs forward and roars, right. It lands on the ground so hard the ground breaks, the rocks explode. Hasan gets launched back, lands on his back, and he says \"Kaya, please\". And as the zap comes out, electricity manifests from the ground, from the crater of the rocks, the zaps come out, and a lot of electricity noises.\n\nAnd nobody wins. Both of them are... whatever. The dog lands above him, all four legs around his body like a protector, right, and then the fight continues, and it's roach against dog. ... injured, and they have an emotional discussion that violence doesn't solve any problems, and they just wish that they would go back to who they were before and had an amicable discussion instead. And then both of them pass out, and it just fades to black, and then the credits happen. I would have the credits be some random bullshit Japanese text, I don't even know, make up some names, we don't care, just filler text bullshit.\n\nAnd for the art style, it's pretty good, and then for the combat, use the one I..."
+        },
+        {
+          "label": "Prompt (v2)",
+          "vod": {
+            "label": "6:04:05",
+            "t_sec": 21845,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21845"
+          },
+          "text": "This looks awful. Stop, stop, stop, stop. We need to redo the whole prompt. I'm gonna give you more, better...\n\nYou're using an older model. Use Kling 4.5 with these references.\n\nFor the art style itself, use this as reference, but for scenery slash for the actions, use this.\n\nWhen it comes down to the size of the monsters, right, which is the dog and the cockroach, I want it to be inspired... use that as reference. And then for the art style, I want you to use this as reference.\n\nThen use this... sent you earlier as well, that's for the actual acts and the combats. And then I'll give references for the actual models. You're gonna have to animatify, you have to transform it to anime version, public figure Asmongold and Hasan.\n\nI like the Attack on Titan combat scene. ... grapples, shot under the cockroach, right, and then spins around its head, and then pulls some wire, and it cuts his head off and shit like that. ... and in the background a bunch of... and he says \"you are no match for the insect\"."
+        }
+      ],
+      "results": [
+        {
+          "label": "6:04:05",
+          "t_sec": 21845,
+          "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21845"
+        }
+      ]
     },
     {
       "id": "xqc-deep-sea-fishing",
       "order": 5,
-      "title_zh": "深海钓鱼 / 海怪 · 过长 prompt 反面教材",
-      "title_en": "Deep-sea fishing / sea monster — over-prompting example",
+      "title": "Deep-sea fishing / sea monster",
       "streamer": "xQc",
       "source_id": "xqc-2026-12-16",
-      "tags": [
-        "剧情",
-        "翻车复盘"
-      ],
-      "fight_scene": false,
+      "date": "2026-12-16",
       "tools": [
         "Kling 4.5"
       ],
-      "start_t_sec": 22703,
-      "start_t_label": "6:18:23",
-      "summary_zh": "暴风雨中的深海钓鱼比赛，最后钓出海怪，日语配音、3 分钟。prompt 写得非常长，成品翻车，他自评 \"I prompted too hard\"，随后总结长 prompt 不如第一版，最好每约 15 秒分段写。",
-      "key_takeaway_zh": "prompt 太长反而变差：按每约 15 秒一段来写，并认真对待每一段。"
+      "tags": [
+        "Story"
+      ],
+      "prompts": [
+        {
+          "label": "Prompt",
+          "vod": {
+            "label": "6:22:33",
+            "t_sec": 22953,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22953"
+          },
+          "text": "You're on Kling 4.5, and this one is gonna be about fishing. Okay, so they're on a big boat in the middle of a storm, deep-sea fishing. Okay, the boat is rocking back and forth, there's lightning that keeps happening, the waves are huge, and they keep rocking back and forth, and they're having a hard time holding on, and they're fighting just to keep balance.\n\nOkay, and there's four guys [at] the side of a boat, right, and it's a little bit of a competition, who gets the biggest fish. Now the first guy reels his fish, okay. After pulling vigorously, he pulls out a massive trout, right, holds it on his chest with both his arms, and it's still flapping around, and he brags to the others about his fish. Then the second... \"not bad, but then watch this\", pulls his rod, right, but he has a standard boot instead. He has no fish, only a boot, and the boot lands on his head, and then the other guy laughs. Third guy says \"oh, I think I got this\", and then he pulls massive, and he gets a massive bluefin tuna that's so big, when it lands at the back of the boat, it rocks the boat.\n\nOkay, but then there's a little bit of silence, and then the boat starts to tip down, and everybody wonders what is happening, and it cuts to the split-screen reaction. Everybody is surprised and scared, everybody's holding onto the railings for dear life. The boat is now going almost into the water, water starting to get in, because the strength of whatever is on the rod of the fourth guy is pulling the boat down. He runs at the back of the boat and starts to pull, and then his muscles start to bulge, like a Super Saiyan, super hard, and he pulls vigorously for a while.\n\nAnd then big zoom-in on the rod, right, where you can feel the tension on the rod, and then the camera goes up along the rod, right, the camera follows the string down into the water. The camera is now into the water and goes down. You can't see anything yet because it's too dark in there, right? The camera keeps going down, and then you see the face of the Loch Ness leviathan sea creature. Camera zooms back out to the people that are scared, and then he slams it up, and then the entire massive underwater beast comes out of the ocean, in the air, super high, and then, almost at its peak climax height, a big lightning strike happens at the same time, to show how... rocks and almost breaks, and they crash onto an island, right, where they inevitably pass out. And then they wake up, it's daytime, and there's the big Loch Ness monster creature next to them that he fished out, and that's it.\n\nAlso make sure it's in Japanese, and have some dialogue in there as well. And make this... I think I said... I don't know how much time I said, but make it three minutes, and cut it into even smaller English subtitles. And I'll give you some visual references, and make sure you swarm all of that hard so that it gets done. Swarm as many agents as you can, do everything that you need to do.\n\n... that's perfect. This is gonna be used as a reference for the fish being caught and how dynamic the frames are. I want impact frames on the pull-out and the fish landing and all that. Make it dramatic, with black bars, reaction..."
+        }
+      ],
+      "results": [
+        {
+          "label": "6:31:28",
+          "t_sec": 23488,
+          "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=23488"
+        }
+      ]
     },
     {
       "id": "xqc-freestyle-fight",
       "order": 6,
-      "title_zh": "AI 自由发挥 · 1 分钟打斗短片",
-      "title_en": "AI freestyle — 1-minute fight short",
+      "title": "AI freestyle: 1-minute fight short",
       "streamer": "xQc",
       "source_id": "xqc-2026-12-16",
-      "tags": [
-        "打斗"
-      ],
-      "fight_scene": true,
+      "date": "2026-12-16",
       "tools": [
         "Kling 4.5"
       ],
-      "start_t_sec": 25427,
-      "start_t_label": "7:03:47",
-      "summary_zh": "1 分钟少年漫 / 2D 漫画风动作：冲击帧、黑边、血腥和 Berserk 式斩击、火影式武术打斗，剧情和台词交给 AI 自己发挥。开头说 12fps / 720p，随后改成 24 FPS。",
-      "key_takeaway_zh": "只给风格和动作要素，把内容交给 AI 自由发挥，是和逐镜头口述相反的做法。"
+      "tags": [
+        "Fight"
+      ],
+      "prompts": [
+        {
+          "label": "Prompt",
+          "vod": {
+            "label": "7:03:47",
+            "t_sec": 25427,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25427"
+          },
+          "text": "Use [Kling] 4.5 to make a twelve fps anime, 720p, one minute total runtime, shonen style, like 2D kind of manga style action, with impact frames and cuts, and some black bar moment, cinematic reaction frames, blood splatter, shot zoom-in, action camera. Berserk style gore, slice combat, Naruto insane martial arts, like realism fighting style, active punch, and whatever.\n\nI want you to think of concepts and go wild, like actually sit down and hallucinate dialogue. Like, if you have an idea, just do that. Whatever something that I said, just come up with some of your own ideas. Like, I want you to imagine it the way that you want.\n\nTwenty-four FPS. The chatters are saying, yeah, twenty-four FPS. Lock it in, swarm it, swarm every component."
+        }
+      ],
+      "results": []
     },
     {
       "id": "xqc-bank-heist-act1",
       "order": 7,
-      "title_zh": "银行劫案 · 第一幕（逐镜头口述）",
-      "title_en": "Bank heist — Act 1 (shot-by-shot dictation)",
+      "title": "Bank heist: Act 1",
       "streamer": "xQc",
       "source_id": "xqc-2026-12-16",
-      "tags": [
-        "剧情",
-        "打斗",
-        "翻车复盘"
-      ],
-      "fight_scene": true,
+      "date": "2026-12-16",
       "tools": [
         "Kling 4.5"
-      ],
-      "start_t_sec": 25727,
-      "start_t_label": "7:08:47",
-      "summary_zh": "约 5 分钟、24 FPS、1080p 的银行劫案第一幕：复古风、日语配音英文字幕，从递纸条、跳上柜台、报警，到女人把枪当手里剑扔出、双钻头钻金库、烟雾弹逃脱、摩托被追到桥上黑屏。他用约 5 分钟逐镜头口述，并要求 gauntlet 循环死磕画风直到接近参考。最后评价整体不行（\"i think it was pretty bad\"）。",
-      "key_takeaway_zh": "超长逐镜头口述 + 循环逼近画风，最后仍不满意，和 15 秒分段的结论呼应。"
-    }
-  ],
-  "events": [
-    {
-      "id": "setup-anime-idea",
-      "project": "overall",
-      "source_id": "xqc-2026-12-16",
-      "kind": "setup",
-      "t_sec": 18871,
-      "t_label": "5:14:31",
-      "quote": "do uh wanna do an anime thing people say they use igg's field is that is that any good cling what's clinging",
-      "summary_zh": "开始考虑做 anime，提到 Higgsfield 和 Kling（字幕把 Kling 识别成 cling）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=18871"
-    },
-    {
-      "id": "setup-kling-45",
-      "project": "overall",
-      "source_id": "xqc-2026-12-16",
-      "kind": "setup",
-      "t_sec": 19331,
-      "t_label": "5:22:11",
-      "quote": "yeah use claim four point five to make a",
-      "summary_zh": "指定用 Kling 4.5（字幕识别成 claim）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=19331"
-    },
-    {
-      "id": "golf-prompt",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 19390,
-      "t_label": "5:23:10",
-      "quote": "golfing right and it has this crazy big swing at the ball and then it um it does a big shock wave off the off the ball",
-      "summary_zh": "口述高尔夫 prompt：大力挥杆、冲击波。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=19390"
-    },
-    {
-      "id": "golf-prompt-style",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 19418,
-      "t_label": "5:23:38",
-      "quote": "make it like uh like a shown style like super and it make a big crowd at the back and everybody uh with camera cutting like DBZ",
-      "summary_zh": "要求少年漫风格、大群观众、DBZ 式镜头切换。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=19418"
-    },
-    {
-      "id": "golf-settings",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 19788,
-      "t_label": "5:29:48",
-      "quote": "it's on medium uh i want my scene to be forty five seconds and also i wanted to ten eighty p",
-      "summary_zh": "设定 45 秒、1080p。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=19788"
-    },
-    {
-      "id": "golf-preview",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "result",
-      "t_sec": 20123,
-      "t_label": "5:35:23",
-      "quote": "it's not terrible it's just in different styles though i mean also this is a preview",
-      "summary_zh": "看预览：不算糟，但风格不统一。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "visual_status": "caption_verified",
-      "visual_note": "Result timing/judgement taken from what xQc said in the spoken captions; frames were not checked one by one.",
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20123"
-    },
-    {
-      "id": "golf-revision",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20131,
-      "t_label": "5:35:31",
-      "quote": "preview it's a preview chat this could be lokey good also what about the impact frame",
-      "summary_zh": "追加 impact frame 要求。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20131"
-    },
-    {
-      "id": "golf-revision-ssj3",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20178,
-      "t_label": "5:36:18",
-      "quote": "wants I want um DBZ Super Saiyan Three",
-      "summary_zh": "要求 DBZ 超赛三式的效果。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20178"
-    },
-    {
-      "id": "golf-revision-shake",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20222,
-      "t_label": "5:37:02",
-      "quote": "everybody's hats fly off the fucking trace lose their leaves all the waters all the bunker full of sands the ground rumbles",
-      "summary_zh": "描述挥杆冲击：帽子飞、树叶掉、沙坑扬沙、地面震动。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20222"
-    },
-    {
-      "id": "setup-project-anime",
-      "project": "overall",
-      "source_id": "xqc-2026-12-16",
-      "kind": "setup",
-      "t_sec": 20290,
-      "t_label": "5:38:10",
-      "quote": "a new chat we're gonna call this new project uh project anime",
-      "summary_zh": "新开「project anime」对话，按作品分文件夹管理。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20290"
-    },
-    {
-      "id": "chess-prompt",
-      "project": "xqc-chess",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20395,
-      "t_label": "5:39:55",
-      "quote": "wanna have a uh thirty second clip ten eighty p where there's a crowd of people",
-      "summary_zh": "30 秒 1080p 国际象棋片段。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20395"
-    },
-    {
-      "id": "chess-prompt-impact",
-      "project": "xqc-chess",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20451,
-      "t_label": "5:40:51",
-      "quote": "want the camera to do some cool zoom ins and some pause impact frames on very close up of the piece being used",
-      "summary_zh": "要求推近和棋子特写的停顿冲击帧。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20451"
-    },
-    {
-      "id": "chess-prompt-mate",
-      "project": "xqc-chess",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20537,
-      "t_label": "5:42:17",
-      "quote": "and then the piece goes flying down with and then uh the crowd goes roaring in the camera bang like a missile predator strike onto the ground and the guy says mate",
-      "summary_zh": "将死一击：棋子像导弹砸地，喊 mate。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20537"
-    },
-    {
-      "id": "chess-reference",
-      "project": "xqc-chess",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20586,
-      "t_label": "5:43:06",
-      "quote": "I'm gonna link some um reference to what",
-      "summary_zh": "准备链接画风参考。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20586"
-    },
-    {
-      "id": "chess-result",
-      "project": "xqc-chess",
-      "source_id": "xqc-2026-12-16",
-      "kind": "result",
-      "t_sec": 20689,
-      "t_label": "5:44:49",
-      "quote": "Not bad, something were scuffed okay but chat with actually. Not bad at all",
-      "summary_zh": "看成片：不算差，有些地方粗糙。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "visual_status": "caption_verified",
-      "visual_note": "Result timing/judgement taken from what xQc said in the spoken captions; frames were not checked one by one.",
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20689"
-    },
-    {
-      "id": "chess-feedback-noref",
-      "project": "xqc-chess",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 20703,
-      "t_label": "5:45:03",
-      "quote": "them so this was with no reference at this that's bad bad transition",
-      "summary_zh": "指出这版没有参考图，转场差。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20703"
-    },
-    {
-      "id": "poker-prompt",
-      "project": "xqc-poker",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20807,
-      "t_label": "5:46:47",
-      "quote": "eighty p I will put the references linked at the bottom now then this",
-      "summary_zh": "开始扑克 prompt，说明会在底部附参考。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20807"
-    },
-    {
-      "id": "poker-prompt-table",
-      "project": "xqc-poker",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20870,
-      "t_label": "5:47:50",
-      "quote": "of a uh of a poker table now there's eight players at the table but in his current hand only four players are still in",
-      "summary_zh": "扑克桌场景：八人桌，四人仍在局。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20870"
-    },
-    {
-      "id": "poker-prompt-cheat",
-      "project": "xqc-poker",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 20996,
-      "t_label": "5:49:56",
-      "quote": "a card there's a trick where he's slight of hand sucks a card from under the table swaps it into his hand and he slams it down the table and he says quads",
-      "summary_zh": "老千手法换牌，拍桌喊 quads。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20996"
-    },
-    {
-      "id": "poker-prompt-2min",
-      "project": "xqc-poker",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 21075,
-      "t_label": "5:51:15",
-      "quote": "actually scrap scrap a woman make it a two minute clip two minutes two minutes",
-      "summary_zh": "改成 2 分钟。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21075"
-    },
-    {
-      "id": "poker-prompt-split",
-      "project": "xqc-poker",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 21099,
-      "t_label": "5:51:39",
-      "quote": "he said squad I want to have a split screen reaction of all the other players with impact frames of the cards going down like like uh like a meteorite land on the ground",
-      "summary_zh": "分屏反应 + 牌落下如陨石的冲击帧。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21099"
-    },
-    {
-      "id": "poker-result",
-      "project": "xqc-poker",
-      "source_id": "xqc-2026-12-16",
-      "kind": "result",
-      "t_sec": 21202,
-      "t_label": "5:53:22",
-      "quote": "holy shit bang bang I fell what I wanted",
-      "summary_zh": "看结果，反应很兴奋（字幕原文如此）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "visual_status": "caption_verified",
-      "visual_note": "Result timing/judgement taken from what xQc said in the spoken captions; frames were not checked one by one.",
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21202"
-    },
-    {
-      "id": "fight-prompt",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 21421,
-      "t_label": "5:57:01",
-      "quote": "the lab okay I want you to make a ten eighty p two minute clip enemy with this reference of an intense one v one martial arts fighter of these two",
-      "summary_zh": "1080p 2 分钟 1v1 武术打斗（enemy = anime 的误识别）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21421"
-    },
-    {
-      "id": "fight-prompt-summon",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 21488,
-      "t_label": "5:58:08",
-      "quote": "co op entry just like in Naruto with the frog guy, but it's Asmond Gold with the King Cock roach and Hassan with the Guardian Dog Kaya coming out",
-      "summary_zh": "火影式召唤登场：Asmongold 的巨型蟑螂、Hasan 的守护犬。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21488"
-    },
-    {
-      "id": "fight-prompt-refs",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 21649,
-      "t_label": "6:00:49",
-      "quote": "and for the art styles pretty good and then uh for the combat use the one I",
-      "summary_zh": "已经分别提到画风参考和打斗参考。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21649"
-    },
-    {
-      "id": "fight-result-bad",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "result",
-      "t_sec": 21845,
-      "t_label": "6:04:05",
-      "quote": "chat this looks awful stop stop stop stop we need to redo the whole prompts",
-      "summary_zh": "初版很糟，决定重写整个 prompt。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "visual_status": "caption_verified",
-      "visual_note": "Result timing/judgement taken from what xQc said in the spoken captions; frames were not checked one by one.",
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21845"
-    },
-    {
-      "id": "fight-model-fix",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 21940,
-      "t_label": "6:05:40",
-      "quote": "you're using an older model um use kling four point five with these references",
-      "summary_zh": "发现用了旧模型，要求改用 Kling 4.5 加参考图。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21940"
-    },
-    {
-      "id": "fight-lesson-split-refs",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "lesson",
-      "t_sec": 22000,
-      "t_label": "6:06:40",
-      "quote": "though um i don't mind it uh for the art style itself use this as reference but for scenery slash for the actions use this",
-      "summary_zh": "关键技巧：画风参考和场景/动作参考分开给。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22000"
-    },
-    {
-      "id": "fight-refs-monsters",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 22067,
-      "t_label": "6:07:47",
-      "quote": "alright this or move that okay okay when it comes down to the to the size of the monsters right which is the dog and the cockroach I want it to be uh inspired",
-      "summary_zh": "怪兽体型另给参考。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22067"
-    },
-    {
-      "id": "fight-refs-style",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 22090,
-      "t_label": "6:08:10",
-      "quote": "the art style I want you to use this as reference",
-      "summary_zh": "画风单独指定参考。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22090"
-    },
-    {
-      "id": "fight-refs-combat",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 22166,
-      "t_label": "6:09:26",
-      "quote": "actual the the acts and the combats and",
-      "summary_zh": "动作/打斗另给参考。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22166"
-    },
-    {
-      "id": "fight-aot-ref",
-      "project": "xqc-asmongold-hasan-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 22338,
-      "t_label": "6:12:18",
-      "quote": "attack on Titans uh combat scene",
-      "summary_zh": "加入进击的巨人打斗场面作为参考。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22338"
-    },
-    {
-      "id": "poker-feedback",
-      "project": "xqc-poker",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 22603,
-      "t_label": "6:16:43",
-      "quote": "I don't know what that is but chat that was chat that was not bad",
-      "summary_zh": "再看成片：不算差。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22603"
-    },
-    {
-      "id": "fish-next",
-      "project": "xqc-deep-sea-fishing",
-      "source_id": "xqc-2026-12-16",
-      "kind": "setup",
-      "t_sec": 22703,
-      "t_label": "6:18:23",
-      "quote": "cooking a ten eighty p one and a half minute segment anime film twenty four",
-      "summary_zh": "准备下一部：1080p、一分半、24fps。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22703"
-    },
-    {
-      "id": "fish-prompt",
-      "project": "xqc-deep-sea-fishing",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 22953,
-      "t_label": "6:22:33",
-      "quote": "'re unkling four point five and this one is gonna be about fishing okay so they're on a big boat in the middle of a storm deep sea fishing",
-      "summary_zh": "用 Kling 4.5 做暴风雨深海钓鱼。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22953"
-    },
-    {
-      "id": "fish-prompt-length",
-      "project": "xqc-deep-sea-fishing",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 23230,
-      "t_label": "6:27:10",
-      "quote": "make sure it's it's um in Japanese and have some phylo dialogue in there as well",
-      "summary_zh": "日语配音和对话。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=23230"
-    },
-    {
-      "id": "fish-prompt-3min",
-      "project": "xqc-deep-sea-fishing",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 23245,
-      "t_label": "6:27:25",
-      "quote": "it but make it to three minutes with it but you Cut it into even smaller English subtitles",
-      "summary_zh": "时长改为 3 分钟，配英文字幕。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=23245"
-    },
-    {
-      "id": "fish-result-bad",
-      "project": "xqc-deep-sea-fishing",
-      "source_id": "xqc-2026-12-16",
-      "kind": "result",
-      "t_sec": 23488,
-      "t_label": "6:31:28",
-      "quote": "sorry this is not this is not what I",
-      "summary_zh": "看结果：不是他想要的。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "visual_status": "caption_verified",
-      "visual_note": "Result timing/judgement taken from what xQc said in the spoken captions; frames were not checked one by one.",
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=23488"
-    },
-    {
-      "id": "fish-feedback-overprompt",
-      "project": "xqc-deep-sea-fishing",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 23544,
-      "t_label": "6:32:24",
-      "quote": "I prompted too hard that's what happened",
-      "summary_zh": "自评 prompt 写过头了。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=23544"
-    },
-    {
-      "id": "fish-model-check",
-      "project": "xqc-deep-sea-fishing",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 23574,
-      "t_label": "6:32:54",
-      "quote": "measure it's using four point five claying four point five",
-      "summary_zh": "确认用的是 Kling 4.5（字幕识别成 claying）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=23574"
-    },
-    {
-      "id": "lesson-15s",
-      "project": "overall",
-      "source_id": "xqc-2026-12-16",
-      "kind": "lesson",
-      "t_sec": 24130,
-      "t_label": "6:42:10",
-      "quote": "thought once again I feel like I feel the first version of all these videos were better like anytime the prompt is long",
-      "summary_zh": "总结：第一版往往更好，prompt 一长就变差。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=24130"
-    },
-    {
-      "id": "lesson-15s-b",
-      "project": "overall",
-      "source_id": "xqc-2026-12-16",
-      "kind": "lesson",
-      "t_sec": 24138,
-      "t_label": "6:42:18",
-      "quote": "long I think it would have to be like every fucking every like fifteen seconds or something like that like and really take it put attention to the prompts",
-      "summary_zh": "建议每约 15 秒分段写 prompt，并认真对待每段。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=24138"
-    },
-    {
-      "id": "review-watch",
-      "project": "overall",
-      "source_id": "xqc-2026-12-16",
-      "kind": "result",
-      "t_sec": 24820,
-      "t_label": "6:53:40",
-      "quote": "forward watch the full film here comes",
-      "summary_zh": "开始回看完整成片。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "visual_status": "caption_verified",
-      "visual_note": "Result timing/judgement taken from what xQc said in the spoken captions; frames were not checked one by one.",
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=24820"
-    },
-    {
-      "id": "golf-feedback-best",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 25033,
-      "t_label": "6:57:13",
-      "quote": "look like sloppy the golf one was the best one visually by a long shot",
-      "summary_zh": "回看时评价高尔夫是视觉上最好的一部。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25033"
-    },
-    {
-      "id": "golf-feedback-insane",
-      "project": "xqc-golf-dbz",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 25221,
-      "t_label": "7:00:21",
-      "quote": "the golf one was insane",
-      "summary_zh": "再次称赞高尔夫那部。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25221"
-    },
-    {
-      "id": "review-arsenal",
-      "project": "overall",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 25280,
-      "t_label": "7:01:20",
-      "quote": "it i even gave it more two D references in terms of style and it still",
-      "summary_zh": "回看时吐槽：即使给了更多 2D 画风参考，结果仍然不好（具体指哪一部字幕不清）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25280"
-    },
-    {
-      "id": "free-prompt",
-      "project": "xqc-freestyle-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25427,
-      "t_label": "7:03:47",
-      "quote": "essay use four point five to make a twelve fps anime seven twenty p one minute total runtime shown in style",
-      "summary_zh": "Kling 4.5，1 分钟，少年漫风格（开头说 12fps / 720p）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25427"
-    },
-    {
-      "id": "free-prompt-style",
-      "project": "xqc-freestyle-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25453,
-      "t_label": "7:04:13",
-      "quote": "like two d kind of manga style action with with impact frames and uh and cuts and some black bar moment cinematic",
-      "summary_zh": "2D 漫画风动作、冲击帧、黑边。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25453"
-    },
-    {
-      "id": "free-prompt-berserk",
-      "project": "xqc-freestyle-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25478,
-      "t_label": "7:04:38",
-      "quote": "in action camera um Berserker style gore slice combat Naruto Insane Martial Arts like realism fighting style active punch",
-      "summary_zh": "Berserk 式血腥斩击、火影式武术打斗。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25478"
-    },
-    {
-      "id": "free-prompt-freestyle",
-      "project": "xqc-freestyle-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25511,
-      "t_label": "7:05:11",
-      "quote": "down and hallucinate dialogue like if you have an idea just do that whatever",
-      "summary_zh": "剧情台词交给 AI 自由发挥。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25511"
-    },
-    {
-      "id": "free-24fps",
-      "project": "xqc-freestyle-fight",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25527,
-      "t_label": "7:05:27",
-      "quote": "want twenty four FPS the hackers are saying yeah twenty four FPS uh lock it in swarm it swarm every component as",
-      "summary_zh": "改为 24 FPS。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25527"
-    },
-    {
-      "id": "bank-idea-pilot",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "setup",
-      "t_sec": 25727,
-      "t_label": "7:08:47",
-      "quote": "like a real anime like it's like a pilot episode it's a pilot episode",
-      "summary_zh": "设想做成真正 anime 的 pilot 集。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25727"
-    },
-    {
-      "id": "bank-prompt",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25781,
-      "t_label": "7:09:41",
-      "quote": "okay now I want you to make one last enemy but I want you to just focus hard on this one swarm it furnish it",
-      "summary_zh": "最后一部，要求集中火力做好。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25781"
-    },
-    {
-      "id": "bank-prompt-length",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25816,
-      "t_label": "7:10:16",
-      "quote": "five minutes twenty four FPS ten eighty",
-      "summary_zh": "5 分钟、24 FPS、1080p。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25816"
-    },
-    {
-      "id": "bank-prompt-robbery",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25841,
-      "t_label": "7:10:41",
-      "quote": "phere the robbers are robbing the city vault",
-      "summary_zh": "题材：劫匪抢劫城市金库。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25841"
-    },
-    {
-      "id": "bank-gauntlet",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25927,
-      "t_label": "7:12:07",
-      "quote": "this reference and you can gauntlet loop the fuck out of this right until the style looks about as close as it can be",
-      "summary_zh": "用 gauntlet 循环反复逼近参考画风。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25927"
-    },
-    {
-      "id": "bank-style",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 25968,
-      "t_label": "7:12:48",
-      "quote": "retrostyle Japanese audio English subtitles subtitles not over black bars",
-      "summary_zh": "复古风、日语配音、英文字幕。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25968"
-    },
-    {
-      "id": "bank-prompt-shuriken",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 26341,
-      "t_label": "7:19:01",
-      "quote": "right the lady the lady pulls her gun out aims at him second guesses what she's gonna do",
-      "summary_zh": "打斗细节：女人举枪又犹豫（随后把枪当手里剑扔出）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=26341"
-    },
-    {
-      "id": "bank-prompt-drills",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 26403,
-      "t_label": "7:20:03",
-      "quote": "secure we don't have the equipment for this main guy once again drops the bag dramatically",
-      "summary_zh": "主犯从包里掏出两把大钻头钻金库。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=26403"
-    },
-    {
-      "id": "bank-end-act1",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 26793,
-      "t_label": "7:26:33",
-      "quote": "then they're about to make it to the bridge and then cut cut black screen end of act one end of act one",
-      "summary_zh": "结尾：逃到桥前黑屏，第一幕结束。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=26793"
-    },
-    {
-      "id": "bank-kling-reminder",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 26867,
-      "t_label": "7:27:47",
-      "quote": "and then uh send it in cling four point five remember cling four point five use",
-      "summary_zh": "再次强调用 Kling 4.5。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=26867"
-    },
-    {
-      "id": "bank-prompt-end",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "prompt",
-      "t_sec": 26887,
-      "t_label": "7:28:07",
-      "quote": "Jay why is it chat this is called a real man's prompt people with their bullshit bullet points",
-      "summary_zh": "口述结束，自称这才是真正的 prompt。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=26887"
-    },
-    {
-      "id": "bank-result",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "result",
-      "t_sec": 27012,
-      "t_label": "7:30:12",
-      "quote": "know what I mean but i mean it wasn't it wasn't bad",
-      "summary_zh": "开始看结果，起初说不算差（此处也可能在说自由发挥那部，字幕不清）。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "visual_status": "caption_verified",
-      "visual_note": "Result timing/judgement taken from what xQc said in the spoken captions; frames were not checked one by one.",
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=27012"
-    },
-    {
-      "id": "bank-feedback-bad",
-      "project": "xqc-bank-heist-act1",
-      "source_id": "xqc-2026-12-16",
-      "kind": "feedback",
-      "t_sec": 27193,
-      "t_label": "7:33:13",
-      "quote": "think it was pretty bad I'm not gonna",
-      "summary_zh": "最后评价整体不行。",
-      "tools": [
-        "Kling 4.5"
-      ],
-      "source_type": "spoken_caption",
-      "verified": true,
-      "kick_url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=27193"
-    }
-  ],
-  "lessons": [
-    {
-      "id": "split-references",
-      "title_zh": "打斗参考图分工",
-      "text_zh": "画风参考和动作/场景参考分开给：\"for the art style itself use this as reference but for scenery slash for the actions use this\"，并加入进击的巨人打斗场面作参考。",
-      "event_ids": [
-        "fight-lesson-split-refs",
-        "fight-aot-ref"
       ],
       "tags": [
-        "打斗"
-      ]
-    },
-    {
-      "id": "chunk-15s",
-      "title_zh": "每约 15 秒分段写 prompt",
-      "text_zh": "他总结第一版往往更好、prompt 一长就变差，建议每约 15 秒一段来写，并认真对待每一段。深海钓鱼就是 \"I prompted too hard\" 的反面例子。",
-      "event_ids": [
-        "lesson-15s",
-        "lesson-15s-b",
-        "fish-feedback-overprompt"
+        "Story",
+        "Fight"
       ],
-      "tags": [
-        "翻车复盘"
-      ]
-    },
-    {
-      "id": "kling-45-version",
-      "title_zh": "确认用的是 Kling 4.5",
-      "text_zh": "打斗初版翻车后他发现在用旧模型，要求 \"use kling four point five with these references\"；银行劫案结尾也再次强调 Kling 4.5。字幕常把 Kling 误识别成 cling / claim / claying。",
-      "event_ids": [
-        "fight-model-fix",
-        "bank-kling-reminder"
+      "prompts": [
+        {
+          "label": "Prompt",
+          "vod": {
+            "label": "7:09:41",
+            "t_sec": 25781,
+            "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=25781"
+          },
+          "text": "Okay, now I want you to make one last anime, but I want you to just focus hard on this one. Swarm it, furnish it, and really extract the reference value.\n\nFive minutes, twenty-four FPS, 1080p. ... the robbers are robbing the city vault. Okay, so, do you make a style? Give me a good style, like I want... I wanted it to be dynamic. ... I wanted to have the art style found in... this reference, and you can gauntlet loop the fuck out of this, right, until the style looks about as close as it can be. Retro style, Japanese audio, English subtitles. Subtitles not over black bars, actually just at the bottom, overlaid on top of the scene.\n\nNormal day, normal day, every day in the city, sun is shining, very nice, calm... and they enter the big bank. Big bank, it's like a vault bank with a bunch of tellers and a bunch of customers. Okay, and four people walk in, okay, one woman, three men, wearing some leather jacket type attire. The lady's wearing some yellow fashionable type of suit, almost like they're gonna ride on a bike, like more motorcycle than sports attire, sport bike glasses.\n\nNow they walk in the bank and go up to the teller. Now the man slips the lady a piece of paper, okay, and a piece... \"don't make a scene, money in the bag\", whatever. You can kind of fill in the blanks on some of this, right, and give it some style, but that's basically the premise. It's very simple to begin with.\n\nOkay, then one of the men springs down and jumps very high, and I want this to be kind of a cinematic, over-dramatic thing with some black bars. Jumps in the air, right, almost like it's in a fighting scene, and lands onto the counter, where it makes a big, big boom, right, big boom. And then I want his glasses to become blacked out, where you can't see who he is, and there's a little bit of a reflection on his glasses. And then the man puts a hand in his leather bag that he's had since the beginning, of course, right, and he pulls out a sawed-off. \"Everybody stay calm, this is just another day at the city vault. Nobody make a scene, or I am gonna turn into a real demon.\"\n\nOkay, now the other men walk over, guns at the tellers, right, and then they tell them to open the vault at the basement of the bank. Now I want to see some jump cuts to other employees, other people, everybody scared, everybody is nervous. Jump cut to one of the employees, right. Nobody's looking at him, right, he's stressed out, and you can see he turns to the side and he presses the button under the desk, button press, right, it's a silent alarm. Jump cut, jump cut, almost like a wire... the camera now sees the wire, electrical wire inside of the wood of the counter, and the wire leads to a sort of telephone device. It rings, wire goes to the ground, across the city, and goes back into the other telephone, which is a telephone of the policeman with the hat. The police picks up, \"yes, this is the police dispatch, state your emergency\". Jump cut back to the other guy, right, that rang the alarm, doesn't say anything, because he doesn't want to make a sound, he doesn't want the bike robbers to know what the fuck is up, right.\n\nOkay, then, as they make themselves go down to the vault, other scene, right, they start to go down to the vault with an employee at gunpoint, so that they could get the key or the code, okay. A civilian, one of the employees, stands up from behind the counter, makes a run for it, right. The lady pulls her gun out, aims at him, second-guesses what she's gonna do, and then she launches her gun forward like a shuriken. The gun flips and flips and flips, and then it hits the runner in the back of the head and knocks them out. Guy from down there says \"what's going on up there\", and then she replies with aura and says \"it's been handled\".\n\nThen they open the gates with the employee at the bottom of the vault, and then they make their way to the big, big vault door, massive, huge. Then a guy says \"this bank is too secure, we don't have the equipment for this\". Main guy once again drops the bag dramatically, both hands are in the bag, crosses both hands, right, like Reaper from Overwatch, pulls out two mega drills, one on each arm, like he's carrying big miniguns, and then he rams it onto the side of the vault, and it starts to drill, and then the noises happen when he starts to drill the vault.\n\nOkay, okay, then another guy notices something, runs upstairs, squints his eyes, right, black bars again, looks out front. He sees a glimpse of a police officer's head peeping inside, yells to the other guys, \"we have a problem, the police have arrived\". Other guy down there, right, says \"I'm on [it]\"... Okay, so then [he] plugs in a device with a special side door and starts to hack the systems in order to decode the keypad. Then at the same time the police start to make themselves into the vault, right, and they hide behind cover, and they start to talk with the other guys, right, they start to negotiate.\n\nThen I want some music that's kind of dramatic, music that's kind of stressful, like the time is ticking, tick tick tick, right, or they have to speed up because they're getting in. And then the guy with the drills, all the other guys are pressing him, \"we don't have time for this, we don't have time for this\", and then he answers, or it says, \"we do\", guy, and then he takes both his hands on the drills and drills hard, like he's pumping. I want some cinematic vibration, like people can feel the drilling in the room. Okay, then the other guys start yelling again, \"we have to go, we have to go\". Then the camera pans with the guy with the drills, he's actually looking backwards, back at the camera, right, well not really, at the front desk type of thing. The vault, there's a frame of impact, right, some big puff of air, the vault bang, it cracks open.\n\n... puts both his arms across his sides and says \"showtime\". Then the police start to make their way in, right, they start to flood, jump cuts, all the sides, all the police coming in, right, jump cuts to everybody, split-screen reaction frames, camera on the vault, camera loaded into the bags, money, money, money, money, all that. Then, one at a time, the police say \"we're coming in\", they rush down the stairs, right. The main man pulls out a smoke bomb and smacks the ground, like a smoke shield, smacks the ground, big puff. Police go, \"they're gonna get away\". We get in there, everybody, they get to the outside door that was hacked now, right. They get outside, they look around, there's nothing. There's a big dust and some noises of cars, and it's actually four... no, two motorcycles, and they have the money, but cop cars get out and they start chasing them. Dynamic scene, dramatic.\n\nAnd then they're about to make it to the bridge, and then cut, cut, black screen. End of act one, end of act one. And you have to wait for episode two, which is in production, but you can still get the manga scan, but don't, yeah, forget...\n\n... and find some kind of dialogue and some cool shots in all of that, and make it into a real kind of like an anime feel. Like, get some references, like study the art of cinema online, and really fill those gaps, and get some cool scenes in there. It's made to be a classic bank heist, right, it's the opener. And super mega swarm this, put a bunch of agents on all tasks, all scenes, put it together, and loop it, loop it if you have to, to make it look good, and it's high quality, as good as the reference frames. And then send it in Kling 4.5, remember, Kling 4.5."
+        }
       ],
-      "tags": []
-    },
-    {
-      "id": "golf-best",
-      "title_zh": "简单题材也能最好看",
-      "text_zh": "回看时他认为高尔夫那部视觉上最好：\"the golf one was the best one visually by a long shot\"。",
-      "event_ids": [
-        "golf-feedback-best"
-      ],
-      "tags": [
-        "运动/竞技"
+      "results": [
+        {
+          "label": "7:30:12",
+          "t_sec": 27012,
+          "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=27012"
+        }
       ]
     }
   ],

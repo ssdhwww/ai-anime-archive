@@ -1,19 +1,32 @@
 {
   "id": "xqc-chess",
   "order": 2,
-  "title_zh": "国际象棋 · 快切与将死冲击",
-  "title_en": "Chess — fast cuts and checkmate impact",
+  "title": "Chess: fast cuts and checkmate impact",
   "streamer": "xQc",
   "source_id": "xqc-2026-12-16",
-  "tags": [
-    "运动/竞技"
-  ],
-  "fight_scene": false,
+  "date": "2026-12-16",
   "tools": [
     "Kling 4.5"
   ],
-  "start_t_sec": 20395,
-  "start_t_label": "5:39:55",
-  "summary_zh": "30 秒 1080p：棋手加速落子、猛拍棋钟，特写冲击帧，最后用马将死、棋子像导弹一样砸下。没有参考图生成，结果不算差但转场和音效被吐槽。",
-  "key_takeaway_zh": "没有参考图时转场容易出问题；冲击音效（砸下）没做到位。"
+  "tags": [
+    "Sports"
+  ],
+  "prompts": [
+    {
+      "label": "Prompt",
+      "vod": {
+        "label": "5:39:55",
+        "t_sec": 20395,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20395"
+      },
+      "text": "I want you to get cooking on a Kling 4.5 1080p anime with references.\n\nI wanna have a thirty-second clip, 1080p, where there's a crowd of people. Okay, then both players are sitting at the table, the clock is on the right. Okay, the players are making moves. The clock starts at twenty... one at a time, okay, and then they hit the clock with the hand, right. It gets closer and closer to zero, so the players accelerate their moves and smack the clock more vigorously. They smack the clock really hard, and as we get closer and closer to zero they hit harder and harder.\n\nAnd I want the camera to do some cool zoom-ins and some pause impact frames on a very close-up of the piece being used. Camera swaps to the top-down to see the players. I want them to start sweating, close-ups, impact frames, slowdowns.\n\nAnd then the player, one of them, wearing a black suit with a burgundy tie, with a very cool lush hairstyle, I want him to checkmate with the horse that squeezes the king where he's stuck, right. And then... camera super zooming on the horse, and it's going along the muzzle, and then its mane and its body, right, and then it has like a little sharp noise, zoom out, and then the piece goes flying down, and then the crowd goes roaring, and the camera bang, like a missile predator strike onto the ground, and the guy says \"mate\". And then a second of silence, and everybody jumps into cheerful cheering, and then the other player smacks the table when all the pieces go...\n\nI'm gonna link some reference to what... anime art style."
+    }
+  ],
+  "results": [
+    {
+      "label": "5:44:49",
+      "t_sec": 20689,
+      "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20689"
+    }
+  ]
 }

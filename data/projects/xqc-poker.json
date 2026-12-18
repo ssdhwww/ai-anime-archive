@@ -1,29 +1,62 @@
 {
   "id": "xqc-poker",
   "order": 3,
-  "title_zh": "扑克 · 2 分钟电影感分屏",
-  "title_en": "Poker — 2-minute cinematic split screen",
+  "title": "Poker: 2-minute cinematic split screen",
   "streamer": "xQc",
   "source_id": "xqc-2026-12-16",
-  "tags": [
-    "运动/竞技",
-    "剧情"
-  ],
-  "fight_scene": false,
+  "date": "2026-12-16",
   "tools": [
     "Kling 4.5"
   ],
-  "start_t_sec": 20807,
-  "start_t_label": "5:46:47",
-  "summary_zh": "2 分钟扑克对局：四人全下、老千暗中换牌喊 \"quads\"，配黑边、跳切观众、分屏反应和陨石落地般的冲击帧。已剪成切片发布。",
-  "key_takeaway_zh": "分屏反应 + 冲击帧 + 黑边是他反复要求的电影感组合。",
-  "published_clips": [
+  "tags": [
+    "Sports",
+    "Story"
+  ],
+  "prompts": [
     {
-      "platform": "youtube",
+      "label": "Prompt",
+      "vod": {
+        "label": "5:46:47",
+        "t_sec": 20807,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20807"
+      },
+      "text": "1080p. I will put the references linked at the bottom.\n\nI want a one-minute clip of a poker table. Now there's eight players at the table, but in his current hand only four players are still in. Okay, then a player looks at his card, big smirk, right, pauses, says \"I'm all in.\" Puts his hand back, winds back, pushes thousands of chips into the middle like a maniac.\n\nNow hold on, second player pauses, thinks for a bit, puts his hand on the table, says \"call,\" pushes all his chips in. Third player puts both his hands to the side and instantly shoves all in. Other players, everybody calls. The middle, the pile of chips is so high it's falling apart, it's falling apart.\n\nNow the first player has top two pair, second player has a full house, third player has a straight, the last player... well, not really. Actually it's not possible. In this anime it is possible, because the man that wins swaps a card. There's a trick where he's sleight of hand, sucks a card from under the table, swaps it into his hand and he slams it down the table, and he says \"quads.\" He says quads in an elongated way, yells it out.\n\n\"But that's impossible!\" The crowd with their hands on their heads. The player with the quads, his glasses, reflection of the other players, little effect on the glasses, he adjusts the glasses... Crowd goes roaring in celebration, dealer slides all the cash to the winner, flourishing pose slash or walk away.\n\nActually scrap, scrap, make it a two-minute clip. Two minutes, two minutes, so that it all fits in, and really take the time to build the cinematography with the black bars. Jump cut to the audience, split screen, slash whatever the man says, whatever, the man slams the ground. When he says quads, I want to have a split-screen reaction of all the other players, with impact frames of the cards going down, like a meteorite landing on the ground. Something grandiose, that's what I want. And I'll give you the references and swarm all that really hard."
+    },
+    {
+      "label": "Follow-up prompt",
+      "vod": {
+        "label": "5:53:42",
+        "t_sec": 21222,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21222"
+      },
+      "text": "Now I want you to use the whole video as a reference frame, right? But also the part itself where the timestamp is linked, where the punch lands. I want him, when he slams the card, just like that.",
+      "links": [
+        {
+          "label": "Reference",
+          "url": "https://youtu.be/Oc78yF8Wr58?t=186"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "label": "5:53:22",
+      "t_sec": 21202,
+      "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=21202"
+    },
+    {
+      "label": "6:15:11",
+      "t_sec": 22511,
+      "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=22511"
+    }
+  ],
+  "clips": [
+    {
+      "label": "Short",
       "url": "https://youtube.com/shorts/Sg_P9CsAsjo"
     },
     {
-      "platform": "x",
+      "label": "X post",
       "url": "https://x.com/danmakukirinuki/status/2133093942170391036"
     }
   ]

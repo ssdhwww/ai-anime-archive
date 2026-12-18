@@ -1,19 +1,41 @@
 {
   "id": "xqc-golf-dbz",
   "order": 1,
-  "title_zh": "高尔夫 · 少年漫 / DBZ 冲击感",
-  "title_en": "Golf — shonen / DBZ impact",
+  "title": "Golf: shonen / DBZ impact",
   "streamer": "xQc",
   "source_id": "xqc-2026-12-16",
-  "tags": [
-    "运动/竞技"
-  ],
-  "fight_scene": false,
+  "date": "2026-12-16",
   "tools": [
     "Kling 4.5"
   ],
-  "start_t_sec": 19390,
-  "start_t_label": "5:23:10",
-  "summary_zh": "本场第一部 anime：少年漫风格的高尔夫挥杆，冲击波、DBZ 式镜头切换和观众反应。追加超赛三级别的震动/冲击帧后，xQc 在 6:57:13 评价它是视觉上最好的一部（\"the golf one was the best one visually by a long shot\"）。",
-  "key_takeaway_zh": "简单题材 + 夸张的冲击反应（帽子飞、草皮掀起、地面震动）也能做出最强的视觉效果。"
+  "tags": [
+    "Sports"
+  ],
+  "prompts": [
+    {
+      "label": "Prompt (v1)",
+      "vod": {
+        "label": "5:23:10",
+        "t_sec": 19390,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=19390"
+      },
+      "text": "Use Kling 4.5 to make a... okay, you know what, let's just do something simple, so it doesn't take too many credits. Something basic, but with some cinematics.\n\nGolfing, right, and it has this crazy big swing at the ball, and then it does a big shock wave off the ball, right, and the ball curves in the air, and there's like a hole in one, right, with a big-ass impact like a meteor landing on the ground. Make it like a shonen style, like Super, and make a big crowd at the back, and everybody, with camera cutting like DBZ, everybody holds their breath as the ball is in the air, and everybody cheers when it lands, and make the other contestants fall on their knees when they see the shot and scream. And swarm all that. But before the shot, make the player think about his shot, and there's a little bit of a gust of wind, and he checks the wind, and then he looks like he's thinking about something, like he has an idea, like he's pondering the shot, and then he places himself at the ball, like he's about to...\n\nI want my scene to be forty-five seconds, and also I want it 1080p. Fuck it, 1080p."
+    },
+    {
+      "label": "Prompt (v2)",
+      "vod": {
+        "label": "5:35:31",
+        "t_sec": 20131,
+        "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20131"
+      },
+      "text": "Also, what about the impact frame? Chat, I want some... some fully... dog shit or farming, like shonen bullshit. Like, I want to see like fucking three hundred frames of the fucking people. I want... I want DBZ Super Saiyan Three.\n\nI want the guy's on the island with the golf club. He swings back, and he swings forward. As he starts swinging down, everybody's hats fly off, the fucking trees lose their leaves, all the waters, all the bunker full of sand, the ground rumbles, people are holding onto the ground, the fucking tee flies off the thing, and all the grass lifts off. All the other players flying in the air, just all the grass lifting off the green, you can see all the mud under the grass."
+    }
+  ],
+  "results": [
+    {
+      "label": "5:35:23",
+      "t_sec": 20123,
+      "url": "https://kick.com/xqc/videos/01a27b9c-cb78-77b5-b7ca-409f9e53b393?t=20123"
+    }
+  ]
 }
