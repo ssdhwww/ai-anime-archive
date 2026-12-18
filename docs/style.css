@@ -25,6 +25,7 @@ button.on{color:var(--text);background:var(--soft);font-weight:600}
 .prompt-text p:last-child{margin:0}
 .links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;margin-top:8px}
 .links.tail{margin-top:4px}
+.search-q{color:var(--muted)}
 .notes{color:#444;font-size:14px}
 .empty{color:var(--muted);padding:34px 0;border-top:1px solid var(--line)}
 .sources{border-top:1px solid var(--line);padding:22px 0 48px;color:var(--muted);font-size:13px}

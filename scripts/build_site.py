@@ -65,6 +65,8 @@ def prompt_block(p, idx):
         links.append(link(vod["url"], f"{label} {vod.get('label', '')}".strip()))
     for x in p.get("links", []) or []:
         links.append(link(x["url"], x.get("label", "Link")))
+    for q in p.get("search_queries", []) or []:
+        links.append(f'<span class="search-q">Search: {e(q)}</span>')
     return (f'<div class="prompt"><div class="prompt-head"><span class="prompt-label">{e(label)}</span>'
             f'<button class="copy" type="button" aria-label="Copy {e(label)}">Copy</button></div>'
             f'<div class="prompt-text">{body}</div>'
@@ -150,6 +152,7 @@ button.on{color:var(--text);background:var(--soft);font-weight:600}
 .prompt-text p:last-child{margin:0}
 .links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;margin-top:8px}
 .links.tail{margin-top:4px}
+.search-q{color:var(--muted)}
 .notes{color:#444;font-size:14px}
 .empty{color:var(--muted);padding:34px 0;border-top:1px solid var(--line)}
 .sources{border-top:1px solid var(--line);padding:22px 0 48px;color:var(--muted);font-size:13px}
